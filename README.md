@@ -11,8 +11,6 @@ Portofolio pribadi modern, responsif, dan profesional yang menampilkan profil, k
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-[Demo Langsung](#) · [Laporkan Bug](#) · [Ajukan Fitur](#)
-
 </div>
 
 ---
@@ -42,9 +40,13 @@ Desain berfokus pada kejelasan, responsivitas, hierarki visual, dan antarmuka da
 ## 🖼️ Pratinjau
 
 <div align="center">
-  <img src="./public/preview-home.png" alt="Tampilan Halaman Home" width="80%" />
-  <p><em>Tambahkan screenshot halaman Home, Skills, atau Projects di sini agar repo lebih menarik dilihat.</em></p>
+  <img src="./screenshots/home.png" alt="Tampilan Halaman Home" width="80%" />
+  <br /><br />
+  <img src="./screenshots/skills.png" alt="Tampilan Halaman Skills" width="45%" />
+  <img src="./screenshots/projects.png" alt="Tampilan Halaman Projects" width="45%" />
 </div>
+
+> Simpan screenshot di folder `screenshots/` pada root project, lalu sesuaikan nama filenya di atas.
 
 ## ✨ Fitur
 
@@ -90,8 +92,8 @@ Pastikan **Node.js** dan **npm** sudah terpasang di perangkat Anda.
 ### Instalasi
 
 ```bash
-git clone https://github.com/username/repo-name.git
-cd repo-name
+git clone https://github.com/AhmadHuseinAlatas/my-portfolio.git
+cd my-portfolio
 npm install
 ```
 
@@ -162,10 +164,9 @@ Tujuan utama proyek ini adalah menjadi portofolio pribadi yang mengomunikasikan 
 
 **Ahmad Husein Alatas**
 
-- 📧 Email: your.email@example.com
-- 💼 LinkedIn: [linkedin.com/in/username](#)
-- 🐙 GitHub: [github.com/username](#)
-- 🌐 Portfolio: [yourdomain.com](#)
+- 📧 Email: [ahmadhuseinalataswork@gmail.com](mailto:ahmadhuseinalataswork@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/ahmad-husein-a-50a64336a](https://www.linkedin.com/in/ahmad-husein-a-50a64336a/)
+- 🐙 GitHub: [github.com/AhmadHuseinAlatas](https://github.com/AhmadHuseinAlatas)
 
 ## 📝 Lisensi
 
