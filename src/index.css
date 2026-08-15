@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-qa-bg text-qa-light font-sans antialiased selection:bg-qa-pass/30 selection:text-qa-pass;
+    overflow-x: hidden;
+    background:
+      radial-gradient(circle at top left, rgba(16, 185, 129, 0.14), transparent 30rem),
+      radial-gradient(circle at 85% 10%, rgba(20, 184, 166, 0.09), transparent 26rem),
+      linear-gradient(180deg, #0a0d14 0%, #0d1117 48%, #080b11 100%);
+  }
+
+  /* Webkit scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-qa-bg;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-qa-border rounded-full hover:bg-qa-pass/50 transition-colors;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20;
+  }
+
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
+
+  .glass {
+    @apply bg-white/[0.04] border border-white/10 backdrop-blur-xl shadow-[0_20px_80px_-45px_rgba(0,0,0,0.75)];
+  }
+
+  .glass-strong {
+    @apply bg-[#0a0d14]/85 border-b border-white/10 backdrop-blur-2xl shadow-[0_18px_60px_-36px_rgba(0,0,0,0.85)];
+  }
+
+  .card {
+    @apply bg-[#121722]/85 border border-[#233047] rounded-2xl shadow-[0_24px_80px_-48px_rgba(0,0,0,0.85)];
+  }
+
+  .premium-panel {
+    @apply relative overflow-hidden rounded-2xl border border-white/10 bg-[#121722]/80 backdrop-blur-xl shadow-[0_28px_90px_-55px_rgba(16,185,129,0.45)];
+  }
+
+  .premium-panel::before {
+    content: '';
+    @apply absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-qa-pass/70 to-transparent;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 rounded-xl bg-qa-pass px-5 py-3 font-mono text-sm font-bold text-qa-bg shadow-lg shadow-qa-pass/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-qa-pass-glow hover:shadow-qa-pass/30 focus:outline-none focus:ring-2 focus:ring-qa-pass/60 focus:ring-offset-2 focus:ring-offset-qa-bg disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-5 py-3 font-mono text-sm font-semibold text-qa-light transition-all duration-300 hover:-translate-y-0.5 hover:border-qa-pass/50 hover:bg-qa-pass/10 hover:text-qa-pass focus:outline-none focus:ring-2 focus:ring-qa-pass/50 focus:ring-offset-2 focus:ring-offset-qa-bg;
+  }
+
+  .section-title {
+    @apply font-display text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl;
+  }
+
+  .section-subtitle {
+    @apply text-base leading-relaxed text-qa-muted md:text-lg;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-qa-pass via-teal-300 to-sky-300 bg-clip-text text-transparent;
+  }
+
+  .tag-primary {
+    @apply rounded-lg border border-qa-pass/20 bg-qa-pass/10 px-2.5 py-1 font-mono text-[11px] font-medium text-qa-pass/90;
+  }
+
+  .animate-on-scroll {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 650ms ease, transform 650ms ease;
+  }
+
+  .animate-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .ambient-grid {
+    background-image:
+      linear-gradient(to right, rgba(148, 163, 184, 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+    background-size: 4rem 4rem;
+    mask-image: radial-gradient(ellipse 70% 55% at 50% 20%, #000 48%, transparent 100%);
+  }
+}
+
+@layer utilities {
+  .text-glow-pass {
+    text-shadow: 0 0 15px rgba(16, 185, 129, 0.4);
+  }
+  .box-glow-pass {
+    box-shadow: 0 0 25px rgba(16, 185, 129, 0.15);
+  }
+}
+
+/* Flip Card Hover Effect */
+div:has(> .flip-card-inner):hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

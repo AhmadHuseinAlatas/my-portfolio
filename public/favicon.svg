@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ahmad Husein QA logo">
+  <defs>
+    <linearGradient id="surface" x1="10" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#142033"/>
+      <stop offset="0.55" stop-color="#0a0d14"/>
+      <stop offset="1" stop-color="#07110f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="14" y1="12" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34d399"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.062 0 0 0 0 0.725 0 0 0 0 0.506 0 0 0 0.7 0"/>
+      <feBlend in="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="url(#surface)"/>
+  <rect x="4.75" y="4.75" width="54.5" height="54.5" rx="17.25" fill="none" stroke="url(#accent)" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M16 18h32M16 46h19" stroke="#1e2638" stroke-width="2" stroke-linecap="round"/>
+  <text x="16" y="38" fill="#f8fafc" font-family="JetBrains Mono, Consolas, monospace" font-size="20" font-weight="800" letter-spacing="-1">AH</text>
+  <circle cx="48" cy="46" r="10" fill="url(#accent)" filter="url(#glow)"/>
+  <path d="M43.5 46.2l3 3.1 6-7" fill="none" stroke="#07110f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
