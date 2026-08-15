@@ -1,101 +1,133 @@
-# Ahmad Husein Alatas - QA Portfolio
+<div align="center">
 
-A modern, responsive, and professional personal portfolio website for Ahmad Husein Alatas, a Software Quality Assurance Engineer. This website presents my profile, QA engineering skills, experience, projects, and contact information through a clean premium interface with smooth minimalist animations.
+# 🧪 Ahmad Husein Alatas — QA Portfolio
 
-## Overview
+**Software Quality Assurance Engineer**
 
-This portfolio was created to showcase my background and professional identity in Software Quality Assurance. It highlights my QA mindset, technical skills, project experience, and ability to communicate quality-focused work in a polished and accessible way.
+Portofolio pribadi modern, responsif, dan profesional yang menampilkan profil, keahlian QA, pengalaman, proyek, dan informasi kontak — dibangun dengan antarmuka premium bergaya dark mode dan animasi minimalis yang halus.
 
-The design focuses on clarity, responsiveness, visual hierarchy, and a modern dark interface suitable for recruiters, clients, and professional connections.
+[![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## Features
+[Demo Langsung](#) · [Laporkan Bug](#) · [Ajukan Fitur](#)
 
-- Modern and responsive portfolio layout
-- Clean dark UI with premium visual styling
-- Smooth minimalist animations and hover interactions
-- Professional hero section with personal branding
-- Skills page for QA tools, technical skills, and soft skills
-- Experience and education timeline
-- Projects page with category filtering
-- Contact page with contact details and message form UI
-- Custom navbar branding and favicon
-- Built with performance-friendly frontend tooling
+</div>
 
-## Tech Stack
+---
 
-- React
-- Vite
-- Tailwind CSS
-- JavaScript
-- React Router DOM
+## 📖 Daftar Isi
 
-## Pages
+- [Tentang Proyek](#-tentang-proyek)
+- [Pratinjau](#-pratinjau)
+- [Fitur](#-fitur)
+- [Tech Stack](#-tech-stack)
+- [Halaman](#-halaman)
+- [Memulai](#-memulai)
+- [Script yang Tersedia](#-script-yang-tersedia)
+- [Struktur Proyek](#-struktur-proyek)
+- [Tujuan Proyek](#-tujuan-proyek)
+- [Kontak](#-kontak)
+- [Lisensi](#-lisensi)
 
-- Home
-- Skills
-- Experience
-- Projects
-- Contact
+---
 
-## Getting Started
+## 💡 Tentang Proyek
 
-Follow these steps to run the project locally.
+Portofolio ini dibuat untuk menampilkan latar belakang dan identitas profesional saya di bidang **Software Quality Assurance**. Website ini menonjolkan QA mindset, keahlian teknis, pengalaman proyek, dan kemampuan mengkomunikasikan hasil kerja yang berorientasi pada kualitas — dikemas dalam tampilan yang rapi dan mudah diakses.
 
-### Prerequisites
+Desain berfokus pada kejelasan, responsivitas, hierarki visual, dan antarmuka dark mode modern yang cocok untuk dilihat oleh recruiter, klien, maupun koneksi profesional lainnya.
 
-Make sure you have Node.js and npm installed on your machine.
+## 🖼️ Pratinjau
 
-### Installation
+<div align="center">
+  <img src="./public/preview-home.png" alt="Tampilan Halaman Home" width="80%" />
+  <p><em>Tambahkan screenshot halaman Home, Skills, atau Projects di sini agar repo lebih menarik dilihat.</em></p>
+</div>
+
+## ✨ Fitur
+
+- 🎨 Layout portofolio modern dan responsif di semua perangkat
+- 🌙 UI dark mode dengan gaya visual premium
+- 🎬 Animasi minimalis dan interaksi hover yang halus
+- 🧑‍💻 Hero section profesional dengan personal branding
+- 🛠️ Halaman Skills untuk tools QA, keahlian teknis, dan soft skills
+- 📈 Timeline pengalaman dan pendidikan
+- 🗂️ Halaman Projects dengan filter kategori
+- ✉️ Halaman Contact lengkap dengan detail kontak dan form pesan
+- 🏷️ Navbar branding dan favicon kustom
+- ⚡ Dibangun dengan tooling frontend yang ringan dan cepat
+
+## 🧰 Tech Stack
+
+| Kategori | Teknologi |
+|---|---|
+| Library UI | React |
+| Build Tool | Vite |
+| Styling | Tailwind CSS |
+| Bahasa | JavaScript |
+| Routing | React Router DOM |
+
+## 📄 Halaman
+
+| Halaman | Deskripsi |
+|---|---|
+| Home | Perkenalan dan personal branding |
+| Skills | Tools QA, keahlian teknis, dan soft skills |
+| Experience | Timeline pengalaman kerja dan pendidikan |
+| Projects | Daftar proyek dengan filter kategori |
+| Contact | Informasi kontak dan form pesan |
+
+## 🚀 Memulai
+
+Ikuti langkah-langkah berikut untuk menjalankan proyek ini secara lokal.
+
+### Prasyarat
+
+Pastikan **Node.js** dan **npm** sudah terpasang di perangkat Anda.
+
+### Instalasi
 
 ```bash
+git clone https://github.com/username/repo-name.git
+cd repo-name
 npm install
 ```
 
-### Run Development Server
+### Menjalankan Development Server
 
 ```bash
 npm run dev
 ```
 
-The local development server will usually run at:
+Server lokal biasanya berjalan di:
 
 ```text
 http://localhost:5173
 ```
 
-### Build for Production
+### Build untuk Produksi
 
 ```bash
 npm run build
 ```
 
-### Preview Production Build
+### Preview Hasil Build Produksi
 
 ```bash
 npm run preview
 ```
 
-## Available Scripts
+## 📜 Script yang Tersedia
 
-```bash
-npm run dev
-```
+| Perintah | Fungsi |
+|---|---|
+| `npm run dev` | Menjalankan development server lokal |
+| `npm run build` | Membuat build untuk produksi |
+| `npm run preview` | Melihat pratinjau hasil build produksi |
 
-Starts the local development server.
-
-```bash
-npm run build
-```
-
-Builds the project for production.
-
-```bash
-npm run preview
-```
-
-Previews the production build locally.
-
-## Project Structure
+## 📁 Struktur Proyek
 
 ```text
 src/
@@ -122,15 +154,25 @@ public/
   profile2.gif
 ```
 
-## Purpose
+## 🎯 Tujuan Proyek
 
-The main purpose of this project is to serve as a personal portfolio that communicates my professional profile as a Software Quality Assurance Engineer. It is designed to be shared with recruiters, clients, and companies as a polished representation of my skills, experience, and project work.
+Tujuan utama proyek ini adalah menjadi portofolio pribadi yang mengomunikasikan profil profesional saya sebagai **Software Quality Assurance Engineer**. Website ini dirancang untuk dibagikan kepada recruiter, klien, dan perusahaan sebagai representasi yang rapi atas keahlian, pengalaman, dan hasil proyek saya.
 
-## Author
+## 📬 Kontak
 
-Ahmad Husein Alatas  
-Software Quality Assurance Engineer
+**Ahmad Husein Alatas**
 
-## License
+- 📧 Email: your.email@example.com
+- 💼 LinkedIn: [linkedin.com/in/username](#)
+- 🐙 GitHub: [github.com/username](#)
+- 🌐 Portfolio: [yourdomain.com](#)
 
-This project is intended for personal portfolio use.
+## 📝 Lisensi
+
+Didistribusikan di bawah lisensi MIT. Lihat `LICENSE` untuk informasi lebih lanjut.
+
+---
+
+<div align="center">
+  <sub>Dibangun dengan ❤️ oleh Ahmad Husein Alatas</sub>
+</div>
