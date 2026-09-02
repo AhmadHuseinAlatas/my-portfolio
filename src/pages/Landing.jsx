@@ -27,17 +27,17 @@ export default function Landing() {
         </div>
 
         {/* Name */}
-        <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight font-display text-white mb-6">
+        <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight font-display text-qa-light mb-6">
           Ahmad Husein <span className="text-qa-pass text-glow-pass">Alatas</span>
         </h1>
 
         {/* Credentials & Tagline */}
         <p className="text-base sm:text-xl text-qa-muted max-w-2xl leading-relaxed mb-4">
-          Lulusan <span className="text-white font-medium">Universitas Gunadarma</span> dengan passion tinggi dalam Software Quality Assurance (QA) & Test Automation.
+          Lulusan <span className="text-qa-light font-medium">Universitas Gunadarma</span> dengan passion tinggi dalam Software Quality Assurance (QA) & Test Automation.
         </p>
 
         <p className="text-sm sm:text-base text-qa-muted/90 max-w-xl font-mono bg-qa-card border border-qa-border p-4 rounded-xl mb-10 text-left sm:text-center">
-          <span className="text-qa-pass font-bold">&gt;</span> Menggabungkan <span className="text-white">ketelitian sistematis</span> dengan <span className="text-white">pemahaman teknis mendalam</span> untuk menghadirkan perangkat lunak berkualitas dan bebas bug.
+          <span className="text-qa-pass font-bold">&gt;</span> Menggabungkan <span className="text-qa-light">ketelitian sistematis</span> dengan <span className="text-qa-light">pemahaman teknis mendalam</span> untuk menghadirkan perangkat lunak berkualitas dan bebas bug.
         </p>
 
         {/* CTA Button */}

@@ -82,7 +82,7 @@ export default function Projects() {
               </span>
               Featured Portfolio
             </div>
-            <h1 className="section-title text-white">
+            <h1 className="section-title text-qa-light">
               Selected <span className="text-gradient">Projects</span>
             </h1>
             <p className="section-subtitle max-w-2xl">
@@ -94,7 +94,7 @@ export default function Projects() {
             <p className="text-xs font-mono uppercase tracking-wider text-qa-muted mb-3">Project coverage</p>
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <div className="text-3xl font-display font-extrabold text-white">{projectsData.length}</div>
+                <div className="text-3xl font-display font-extrabold text-qa-light">{projectsData.length}</div>
                 <div className="text-xs text-qa-muted">case studies</div>
               </div>
               <div>
@@ -112,8 +112,8 @@ export default function Projects() {
               onClick={() => setActiveCategory(cat)}
               className={`px-5 py-2.5 rounded-xl font-medium text-sm transition-all duration-300 cursor-pointer ${
                 activeCategory === cat
-                  ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/40 shadow-[0_0_20px_rgba(16,185,129,0.2)] -translate-y-0.5'
-                  : 'bg-[#161b22] border border-[#30363d] text-gray-400 hover:text-white hover:border-emerald-500/30 hover:-translate-y-0.5'
+                  ? 'bg-emerald-500/15 text-qa-active border border-emerald-500/40 shadow-[0_0_20px_rgba(16,185,129,0.2)] -translate-y-0.5'
+                  : 'bg-qa-panel border border-qa-panel-border text-qa-muted hover:text-qa-light hover:border-emerald-500/30 hover:-translate-y-0.5'
               }`}
             >
               {cat}
@@ -122,7 +122,7 @@ export default function Projects() {
         </div>
 
         <div className="text-center mb-8">
-          <span className="text-gray-500 text-xs font-mono">
+          <span className="text-qa-muted text-xs font-mono">
             Menampilkan {filteredProjects.length} dari {projectsData.length} proyek
           </span>
         </div>

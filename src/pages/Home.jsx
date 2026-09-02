@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react'
-import { Link } from 'react-router-dom'
 import StatusBadge from '../components/StatusBadge'
 
 function TypewriterName() {
@@ -55,7 +54,7 @@ function TypewriterName() {
     : ''
 
   return (
-    <h1 className="min-h-[1.16em] whitespace-nowrap text-[2rem] sm:text-5xl xl:text-6xl font-extrabold tracking-tight font-display text-white leading-[1.04]">
+    <h1 className="min-h-[1.16em] whitespace-nowrap text-[2rem] sm:text-5xl xl:text-6xl font-extrabold tracking-tight font-display text-qa-light leading-[1.04]">
       <span>{firstPart}</span>
       {displayText.length > firstEnd && <span> </span>}
       {middlePart && <span className="text-gradient">{middlePart}</span>}
@@ -83,7 +82,7 @@ export default function Home() {
           </div>
 
           <p className="text-qa-muted text-base md:text-lg leading-relaxed">
-            Saya memastikan kualitas dan keandalan produk digital melalui <strong className="text-white">pengujian menyeluruh dan terstruktur</strong>. Spesialis dalam Manual dan Automated Testing untuk menjamin software bebas bug.
+            Saya memastikan kualitas dan keandalan produk digital melalui <strong className="text-qa-light">pengujian menyeluruh dan terstruktur</strong>. Spesialis dalam Manual dan Automated Testing untuk menjamin software bebas bug.
           </p>
 
           <div className="grid grid-cols-3 gap-3 w-full max-w-xl py-2">
@@ -93,22 +92,28 @@ export default function Home() {
               ['Auto', 'Testing'],
             ].map(([value, label]) => (
               <div key={value} className="premium-panel px-4 py-3">
-                <div className="text-white font-display text-lg sm:text-xl font-extrabold">{value}</div>
+                <div className="text-qa-light font-display text-lg sm:text-xl font-extrabold">{value}</div>
                 <div className="text-qa-muted text-[10px] sm:text-[11px] font-mono uppercase tracking-wider">{label}</div>
               </div>
             ))}
           </div>
 
-          <div className="flex flex-wrap items-center justify-start gap-4 pt-2">
-            <Link to="/projects" className="btn-primary">
+          <div className="flex flex-wrap items-center justify-start gap-3 sm:gap-4 pt-2">
+            <a href="#projects" className="btn-primary">
               Lihat Proyek
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
-            </Link>
-            <Link to="/contact" className="btn-outline">
+            </a>
+            <a href="/cv.pdf" download className="btn-outline group">
+              Download CV
+              <svg className="w-4 h-4 group-hover:translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+            </a>
+            <a href="#contact" className="text-qa-light hover:text-qa-pass text-sm font-mono transition-colors underline underline-offset-4 hidden sm:inline-block">
               Hubungi Saya
-            </Link>
+            </a>
           </div>
 
           <div className="flex items-center gap-4 pt-4 border-t border-qa-border/60 w-full">
@@ -173,12 +178,12 @@ export default function Home() {
       </section>
 
       <section className="premium-panel p-8 sm:p-12 space-y-6 text-left">
-        <h2 className="text-2xl font-bold text-white font-display flex items-center gap-3">
+        <h2 className="text-2xl font-bold text-qa-light font-display flex items-center gap-3">
           <span className="text-qa-pass font-mono text-lg">&gt;</span> About My QA Mindset
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-qa-muted text-sm leading-relaxed">
           <p>
-            Berlatar belakang pendidikan Teknik Informatika di <strong className="text-white">Universitas Gunadarma</strong>, saya membentuk ketelitian tinggi melalui pengujian manual, penyusunan Test Case, dan pelaporan Bug secara terstruktur.
+            Berlatar belakang pendidikan Teknik Informatika di <strong className="text-qa-light">Universitas Gunadarma</strong>, saya membentuk ketelitian tinggi melalui pengujian manual, penyusunan Test Case, dan pelaporan Bug secara terstruktur.
           </p>
           <p>
             Saya tidak hanya melihat apakah sebuah fitur berjalan, tetapi juga memastikan standar kualitas tertinggi terpenuhi, mengurangi risiko, dan memberikan pengalaman pengguna yang lebih stabil.

@@ -2,6 +2,40 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --color-qa-bg: 10 13 20;
+  --color-qa-card: 18 23 34;
+  --color-qa-panel: 22 27 34;
+  --color-qa-border: 30 38 56;
+  --color-qa-panel-border: 48 54 61;
+  --color-qa-muted: 100 116 139;
+  --color-qa-light: 241 245 249;
+  --color-qa-active: 110 231 183;
+  
+  --grad-start: #0a0d14;
+  --grad-mid: #0d1117;
+  --grad-end: #080b11;
+  --grad-glass: rgba(10, 13, 20, 0.85);
+  --grad-ambient: rgba(148, 163, 184, 0.07);
+}
+
+html.light {
+  --color-qa-bg: 248 250 252;
+  --color-qa-card: 255 255 255;
+  --color-qa-panel: 255 255 255;
+  --color-qa-border: 226 232 240;
+  --color-qa-panel-border: 203 213 225;
+  --color-qa-muted: 71 85 105;
+  --color-qa-light: 15 23 42;
+  --color-qa-active: 4 120 87;
+
+  --grad-start: #f8fafc;
+  --grad-mid: #f1f5f9;
+  --grad-end: #e2e8f0;
+  --grad-glass: rgba(255, 255, 255, 0.85);
+  --grad-ambient: rgba(15, 23, 42, 0.04);
+}
+
 @layer base {
   *, *::before, *::after {
     box-sizing: border-box;
@@ -12,12 +46,12 @@
   }
 
   body {
-    @apply bg-qa-bg text-qa-light font-sans antialiased selection:bg-qa-pass/30 selection:text-qa-pass;
+    @apply bg-qa-bg text-qa-light font-sans antialiased selection:bg-qa-pass/30 selection:text-qa-pass transition-colors duration-300;
     overflow-x: hidden;
     background:
-      radial-gradient(circle at top left, rgba(16, 185, 129, 0.14), transparent 30rem),
-      radial-gradient(circle at 85% 10%, rgba(20, 184, 166, 0.09), transparent 26rem),
-      linear-gradient(180deg, #0a0d14 0%, #0d1117 48%, #080b11 100%);
+      radial-gradient(circle at top left, rgba(16, 185, 129, 0.12), transparent 30rem),
+      radial-gradient(circle at 85% 10%, rgba(20, 184, 166, 0.07), transparent 26rem),
+      linear-gradient(180deg, var(--grad-start) 0%, var(--grad-mid) 48%, var(--grad-end) 100%);
   }
 
   /* Webkit scrollbar */
@@ -42,19 +76,20 @@
   }
 
   .glass {
-    @apply bg-white/[0.04] border border-white/10 backdrop-blur-xl shadow-[0_20px_80px_-45px_rgba(0,0,0,0.75)];
+    @apply bg-qa-panel/40 border border-qa-border backdrop-blur-xl shadow-lg;
   }
 
   .glass-strong {
-    @apply bg-[#0a0d14]/85 border-b border-white/10 backdrop-blur-2xl shadow-[0_18px_60px_-36px_rgba(0,0,0,0.85)];
+    background-color: var(--grad-glass);
+    @apply border-b border-qa-border backdrop-blur-2xl shadow-xl;
   }
 
   .card {
-    @apply bg-[#121722]/85 border border-[#233047] rounded-2xl shadow-[0_24px_80px_-48px_rgba(0,0,0,0.85)];
+    @apply bg-qa-card border border-qa-border rounded-2xl shadow-xl;
   }
 
   .premium-panel {
-    @apply relative overflow-hidden rounded-2xl border border-white/10 bg-[#121722]/80 backdrop-blur-xl shadow-[0_28px_90px_-55px_rgba(16,185,129,0.45)];
+    @apply relative overflow-hidden rounded-2xl border border-qa-panel-border bg-qa-panel backdrop-blur-xl shadow-xl transition-colors duration-300;
   }
 
   .premium-panel::before {
@@ -67,7 +102,7 @@
   }
 
   .btn-outline {
-    @apply inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-5 py-3 font-mono text-sm font-semibold text-qa-light transition-all duration-300 hover:-translate-y-0.5 hover:border-qa-pass/50 hover:bg-qa-pass/10 hover:text-qa-pass focus:outline-none focus:ring-2 focus:ring-qa-pass/50 focus:ring-offset-2 focus:ring-offset-qa-bg;
+    @apply inline-flex items-center gap-2 rounded-xl border border-qa-border bg-qa-panel/30 px-5 py-3 font-mono text-sm font-semibold text-qa-light transition-all duration-300 hover:-translate-y-0.5 hover:border-qa-pass/50 hover:bg-qa-pass/10 hover:text-qa-pass focus:outline-none focus:ring-2 focus:ring-qa-pass/50 focus:ring-offset-2 focus:ring-offset-qa-bg;
   }
 
   .section-title {
@@ -99,8 +134,8 @@
 
   .ambient-grid {
     background-image:
-      linear-gradient(to right, rgba(148, 163, 184, 0.07) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+      linear-gradient(to right, var(--grad-ambient) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grad-ambient) 1px, transparent 1px);
     background-size: 4rem 4rem;
     mask-image: radial-gradient(ellipse 70% 55% at 50% 20%, #000 48%, transparent 100%);
   }

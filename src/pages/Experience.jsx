@@ -1,9 +1,10 @@
 import StatusBadge from '../components/StatusBadge'
 import Timeline from '../components/Timeline'
+import { Briefcase, GraduationCap, Award } from 'lucide-react'
 
 const experiences = [
   {
-    year: 'Mei 2023 — Juli 2023',
+    year: 'Februari 2022 — April 2022',
     title: 'Multimedia Designer & Website Programmer',
     company: 'seactiv.com',
     location: 'Remote / Indonesia',
@@ -11,6 +12,7 @@ const experiences = [
     tags: ['Web Development', 'Multimedia Design', 'Programming'],
     badge: 'verified',
     current: false,
+    certificate: '/seactiv-certificate.jpg',
   },
   {
     year: '2025 — 2026',
@@ -47,6 +49,29 @@ const education = [
   },
 ]
 
+const certifications = [
+  {
+    year: '2023',
+    title: 'Certified Tester Foundation Level (CTFL)',
+    company: 'ISTQB',
+    location: 'Online',
+    description: 'Sertifikasi fundamental pengujian perangkat lunak berstandar internasional yang mencakup teknik desain pengujian, siklus hidup pengujian, dan manajemen kualitas.',
+    tags: ['ISTQB', 'Manual Testing', 'QA'],
+    badge: 'verified',
+    current: false,
+  },
+  {
+    year: '2024',
+    title: 'Automated Software Testing with Cypress',
+    company: 'Udemy',
+    location: 'Online',
+    description: 'Pelatihan komprehensif tentang pengujian E2E (End-to-End) modern menggunakan Cypress, mencakup CI/CD dan pelaporan test otomatis.',
+    tags: ['Cypress', 'Automation', 'E2E'],
+    badge: 'passed',
+    current: false,
+  }
+]
+
 export default function Experience() {
   return (
     <div className="relative pt-28 pb-20 section-padding">
@@ -58,7 +83,7 @@ export default function Experience() {
         {/* Header */}
         <div className="relative mb-24">
           <div className="absolute inset-0 bg-emerald-500/10 blur-[100px] rounded-full pointer-events-none" />
-          <div className="relative bg-[#161b22]/80 backdrop-blur-xl border border-[#30363d] rounded-3xl p-8 md:p-12 text-center max-w-4xl mx-auto shadow-[0_0_40px_rgba(16,185,129,0.1)]">
+          <div className="relative bg-qa-panel/80 backdrop-blur-xl border border-qa-panel-border rounded-3xl p-8 md:p-12 text-center max-w-4xl mx-auto shadow-[0_0_40px_rgba(16,185,129,0.1)]">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-sm font-mono font-medium mb-6">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
@@ -67,11 +92,11 @@ export default function Experience() {
               Career Journey
             </div>
             
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 tracking-tight leading-tight">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-qa-light mb-6 tracking-tight leading-tight">
               Experience <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-400">&</span> Education
             </h1>
             
-            <p className="text-gray-400 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
+            <p className="text-qa-muted text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
               Perjalanan karir profesional dan latar belakang pendidikan dalam dunia <strong className="text-emerald-400 font-medium">Software Quality Assurance</strong> serta <strong className="text-emerald-400 font-medium">Pengembangan Sistem</strong>.
             </p>
             
@@ -87,19 +112,34 @@ export default function Experience() {
         {/* Experience Section */}
         <div className="mb-20">
           <div className="flex items-center gap-3 mb-10 justify-center">
-            <span className="text-2xl">💼</span>
-            <h2 className="text-2xl font-bold text-white">Pengalaman Kerja</h2>
+            <div className="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center">
+              <Briefcase className="w-5 h-5 text-emerald-400" />
+            </div>
+            <h2 className="text-2xl font-bold text-qa-light">Pengalaman Kerja</h2>
           </div>
           <Timeline items={experiences} />
         </div>
 
         {/* Education Section */}
-        <div>
+        <div className="mb-20">
           <div className="flex items-center gap-3 mb-10 justify-center">
-            <span className="text-2xl">🎓</span>
-            <h2 className="text-2xl font-bold text-white">Pendidikan</h2>
+            <div className="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center">
+              <GraduationCap className="w-5 h-5 text-emerald-400" />
+            </div>
+            <h2 className="text-2xl font-bold text-qa-light">Pendidikan</h2>
           </div>
           <Timeline items={education} />
+        </div>
+
+        {/* Certifications Section */}
+        <div>
+          <div className="flex items-center gap-3 mb-10 justify-center">
+            <div className="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center">
+              <Award className="w-5 h-5 text-emerald-400" />
+            </div>
+            <h2 className="text-2xl font-bold text-qa-light">Sertifikasi & Lisensi</h2>
+          </div>
+          <Timeline items={certifications} />
         </div>
       </div>
     </div>

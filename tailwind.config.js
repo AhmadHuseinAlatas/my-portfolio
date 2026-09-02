@@ -13,15 +13,18 @@ export default {
       },
       colors: {
         qa: {
-          bg: '#0a0d14',         // Deep obsidian QA dark background
-          card: '#121722',       // Surface card background
-          border: '#1e2638',     // Subtle border color
-          pass: '#10b981',       // Emerald "PASSED" test status accent
+          bg: 'rgb(var(--color-qa-bg) / <alpha-value>)',
+          card: 'rgb(var(--color-qa-card) / <alpha-value>)',
+          panel: 'rgb(var(--color-qa-panel) / <alpha-value>)',
+          border: 'rgb(var(--color-qa-border) / <alpha-value>)',
+          'panel-border': 'rgb(var(--color-qa-panel-border) / <alpha-value>)',
+          pass: '#10b981',
           'pass-glow': '#059669',
-          fail: '#ef4444',       // Red "FAILED" status
-          warn: '#f59e0b',       // Amber "WARNING" status
-          muted: '#64748b',      // Muted slate text
-          light: '#f1f5f9',      // Bright text
+          fail: '#ef4444',
+          warn: '#f59e0b',
+          muted: 'rgb(var(--color-qa-muted) / <alpha-value>)',
+          light: 'rgb(var(--color-qa-light) / <alpha-value>)',
+          active: 'rgb(var(--color-qa-active) / <alpha-value>)',
         },
         primary: {
           300: '#6ee7b7',

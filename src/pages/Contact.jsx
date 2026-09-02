@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import StatusBadge from '../components/StatusBadge'
+import { Mail, MapPin, Share2, CheckCircle } from 'lucide-react'
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -36,7 +37,7 @@ export default function Contact() {
         {/* Header */}
         <div className="text-center mb-16">
           <StatusBadge variant="available" label="Open for Opportunities" size="lg" className="mb-4" />
-          <h1 className="section-title text-white mb-4">
+          <h1 className="section-title text-qa-light mb-4">
             Get in <span className="text-gradient">Touch</span>
           </h1>
           <p className="section-subtitle max-w-xl mx-auto">
@@ -48,41 +49,41 @@ export default function Contact() {
           {/* Left Info Column */}
           <div className="lg:col-span-2 flex flex-col gap-6">
             <div className="card p-8">
-              <h2 className="text-white font-bold text-xl mb-6">Informasi Kontak</h2>
+              <h2 className="text-qa-light font-bold text-xl mb-6">Informasi Kontak</h2>
 
               <div className="flex flex-col gap-6">
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-primary-500/10 border border-primary-500/20 flex items-center justify-center text-primary-400 text-xl flex-shrink-0">
-                    📧
+                  <div className="w-12 h-12 rounded-xl bg-primary-500/10 border border-primary-500/20 flex items-center justify-center flex-shrink-0">
+                    <Mail className="w-5 h-5 text-emerald-400" />
                   </div>
                   <div>
-                    <h3 className="text-dark-400 text-xs font-mono uppercase tracking-wider">Email</h3>
-                    <a href="mailto:ahmadhuseinalataswork@gmail.com" className="text-white font-medium hover:text-primary-400 transition-colors">
+                    <h3 className="text-qa-muted text-xs font-mono uppercase tracking-wider">Email</h3>
+                    <a href="mailto:ahmadhuseinalataswork@gmail.com" className="text-qa-light font-medium hover:text-primary-400 transition-colors">
                       ahmadhuseinalataswork@gmail.com
                     </a>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-accent-500/10 border border-accent-500/20 flex items-center justify-center text-accent-400 text-xl flex-shrink-0">
-                    📍
+                  <div className="w-12 h-12 rounded-xl bg-accent-500/10 border border-accent-500/20 flex items-center justify-center flex-shrink-0">
+                    <MapPin className="w-5 h-5 text-emerald-400" />
                   </div>
                   <div>
-                    <h3 className="text-dark-400 text-xs font-mono uppercase tracking-wider">Lokasi</h3>
-                    <p className="text-white font-medium">Jakarta, Indonesia (Open for Remote)</p>
+                    <h3 className="text-qa-muted text-xs font-mono uppercase tracking-wider">Lokasi</h3>
+                    <p className="text-qa-light font-medium">Jakarta, Indonesia (Open for Remote)</p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 text-xl flex-shrink-0">
-                    💬
+                  <div className="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center flex-shrink-0">
+                    <Share2 className="w-5 h-5 text-emerald-400" />
                   </div>
                   <div>
-                    <h3 className="text-dark-400 text-xs font-mono uppercase tracking-wider">Sosial Media</h3>
+                    <h3 className="text-qa-muted text-xs font-mono uppercase tracking-wider">Sosial Media</h3>
                     <div className="flex gap-3 mt-2">
-                      <a href="https://github.com/AhmadHuseinAlatas" target="_blank" rel="noreferrer" className="text-dark-300 hover:text-white transition-colors text-sm font-medium">GitHub</a>
-                      <span className="text-dark-600">•</span>
-                      <a href="https://www.instagram.com/madseint/" target="_blank" rel="noreferrer" className="text-dark-300 hover:text-white transition-colors text-sm font-medium">Instagram</a>
+                      <a href="https://github.com/AhmadHuseinAlatas" target="_blank" rel="noreferrer" className="text-qa-muted hover:text-qa-light transition-colors text-sm font-medium">GitHub</a>
+                      <span className="text-qa-muted">•</span>
+                      <a href="https://www.instagram.com/madseint/" target="_blank" rel="noreferrer" className="text-qa-muted hover:text-qa-light transition-colors text-sm font-medium">Instagram</a>
                     </div>
                   </div>
                 </div>
@@ -94,7 +95,7 @@ export default function Contact() {
               <div className="flex items-center gap-2 mb-2">
                 <StatusBadge variant="active" label="Status Saat Ini" size="sm" />
               </div>
-              <p className="text-dark-300 text-sm leading-relaxed">
+              <p className="text-qa-muted text-sm leading-relaxed">
                 Tersedia untuk proyek freelance, posisi full-time, maupun konsultasi teknis. Est. respon pesan: <strong>&lt; 24 Jam</strong>.
               </p>
             </div>
@@ -105,11 +106,11 @@ export default function Contact() {
             <div className="card p-8">
               {submitted ? (
                 <div className="py-12 text-center flex flex-col items-center gap-4">
-                  <div className="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-3xl mb-2">
-                    ✓
+                  <div className="w-16 h-16 rounded-full bg-emerald-500/20 flex items-center justify-center mb-2">
+                    <CheckCircle className="w-8 h-8 text-emerald-400" />
                   </div>
-                  <h3 className="text-2xl font-bold text-white">Pesan Terkirim!</h3>
-                  <p className="text-dark-300 max-w-md text-sm leading-relaxed">
+                  <h3 className="text-2xl font-bold text-qa-light">Pesan Terkirim!</h3>
+                  <p className="text-qa-muted max-w-md text-sm leading-relaxed">
                     Terima kasih telah menghubungi. Saya akan membaca pesan Anda dan membalasnya secepat mungkin.
                   </p>
                   <button
@@ -121,11 +122,11 @@ export default function Contact() {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="flex flex-col gap-6">
-                  <h2 className="text-white font-bold text-xl">Kirim Pesan</h2>
+                  <h2 className="text-qa-light font-bold text-xl">Kirim Pesan</h2>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                     <div className="flex flex-col gap-2">
-                      <label htmlFor="name" className="text-dark-300 text-sm font-medium">Nama Lengkap</label>
+                      <label htmlFor="name" className="text-qa-muted text-sm font-medium">Nama Lengkap</label>
                       <input
                         type="text"
                         id="name"
@@ -134,12 +135,12 @@ export default function Contact() {
                         value={formData.name}
                         onChange={handleChange}
                         placeholder="Ahmad Husein"
-                        className="bg-dark-900/80 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-dark-500 focus:outline-none focus:border-primary-500 transition-colors text-sm"
+                        className="bg-qa-card/80 border border-qa-border rounded-xl px-4 py-3 text-qa-light placeholder-qa-muted focus:outline-none focus:border-primary-500 transition-colors text-sm"
                       />
                     </div>
 
                     <div className="flex flex-col gap-2">
-                      <label htmlFor="email" className="text-dark-300 text-sm font-medium">Email Anda</label>
+                      <label htmlFor="email" className="text-qa-muted text-sm font-medium">Email Anda</label>
                       <input
                         type="email"
                         id="email"
@@ -148,13 +149,13 @@ export default function Contact() {
                         value={formData.email}
                         onChange={handleChange}
                         placeholder="email@contoh.com"
-                        className="bg-dark-900/80 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-dark-500 focus:outline-none focus:border-primary-500 transition-colors text-sm"
+                        className="bg-qa-card/80 border border-qa-border rounded-xl px-4 py-3 text-qa-light placeholder-qa-muted focus:outline-none focus:border-primary-500 transition-colors text-sm"
                       />
                     </div>
                   </div>
 
                   <div className="flex flex-col gap-2">
-                    <label htmlFor="subject" className="text-dark-300 text-sm font-medium">Subjek / Topik</label>
+                    <label htmlFor="subject" className="text-qa-muted text-sm font-medium">Subjek / Topik</label>
                     <input
                       type="text"
                       id="subject"
@@ -163,12 +164,12 @@ export default function Contact() {
                       value={formData.subject}
                       onChange={handleChange}
                       placeholder="Penawaran Proyek / Pertanyaan"
-                      className="bg-dark-900/80 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-dark-500 focus:outline-none focus:border-primary-500 transition-colors text-sm"
+                      className="bg-qa-card/80 border border-qa-border rounded-xl px-4 py-3 text-qa-light placeholder-qa-muted focus:outline-none focus:border-primary-500 transition-colors text-sm"
                     />
                   </div>
 
                   <div className="flex flex-col gap-2">
-                    <label htmlFor="message" className="text-dark-300 text-sm font-medium">Pesan</label>
+                    <label htmlFor="message" className="text-qa-muted text-sm font-medium">Pesan</label>
                     <textarea
                       id="message"
                       name="message"
@@ -177,7 +178,7 @@ export default function Contact() {
                       value={formData.message}
                       onChange={handleChange}
                       placeholder="Tuliskan pesan atau detail proyek Anda di sini..."
-                      className="bg-dark-900/80 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-dark-500 focus:outline-none focus:border-primary-500 transition-colors text-sm resize-none"
+                      className="bg-qa-card/80 border border-qa-border rounded-xl px-4 py-3 text-qa-light placeholder-qa-muted focus:outline-none focus:border-primary-500 transition-colors text-sm resize-none"
                     />
                   </div>
 

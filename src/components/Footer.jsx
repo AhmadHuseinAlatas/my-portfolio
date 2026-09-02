@@ -42,33 +42,33 @@ export default function Footer() {
   const year = new Date().getFullYear()
 
   return (
-    <footer className="border-t border-white/5 bg-dark-950/80 backdrop-blur-sm">
+    <footer className="border-t border-qa-border bg-qa-bg/80 backdrop-blur-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-primary-500 to-accent-500 flex items-center justify-center font-mono font-bold text-white text-sm">
+              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-primary-500 to-accent-500 flex items-center justify-center font-mono font-bold text-qa-light text-sm">
                 AH
               </div>
-              <span className="font-bold text-white text-lg tracking-tight">
+              <span className="font-bold text-qa-light text-lg tracking-tight">
                 Ahmad Husein<span className="text-gradient">.</span>
               </span>
             </div>
-            <p className="text-dark-400 text-sm leading-relaxed max-w-xs">
+            <p className="text-qa-muted text-sm leading-relaxed max-w-xs">
               Software Quality Assurance Engineer yang bersemangat memastikan rilis perangkat lunak bebas bug.
             </p>
           </div>
 
           {/* Nav Links */}
           <div>
-            <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-widest">Navigasi</h3>
+            <h3 className="text-qa-light font-semibold mb-4 text-sm uppercase tracking-widest">Navigasi</h3>
             <ul className="space-y-2">
               {navLinks.map(({ to, label }) => (
                 <li key={to}>
                   <NavLink
                     to={to}
-                    className="text-dark-400 hover:text-primary-400 text-sm transition-colors duration-200"
+                    className="text-qa-muted hover:text-primary-400 text-sm transition-colors duration-200"
                   >
                     {label}
                   </NavLink>
@@ -79,7 +79,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-widest">Kontak</h3>
+            <h3 className="text-qa-light font-semibold mb-4 text-sm uppercase tracking-widest">Kontak</h3>
             <div className="flex gap-3 mb-4">
               {socials.map(({ label, href, icon }) => (
                 <a
@@ -88,24 +88,24 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={label}
-                  className="w-10 h-10 glass rounded-xl flex items-center justify-center text-dark-400 hover:text-primary-400 hover:border-primary-500/40 transition-all duration-200 hover:-translate-y-0.5"
+                  className="w-10 h-10 glass rounded-xl flex items-center justify-center text-qa-muted hover:text-primary-400 hover:border-primary-500/40 transition-all duration-200 hover:-translate-y-0.5"
                 >
                   {icon}
                 </a>
               ))}
             </div>
-            <a href="mailto:ahmadhuseinalataswork@gmail.com" className="text-dark-500 text-sm hover:text-primary-400 transition-colors">
+            <a href="mailto:ahmadhuseinalataswork@gmail.com" className="text-qa-muted text-sm hover:text-primary-400 transition-colors">
               ahmadhuseinalataswork@gmail.com
             </a>
           </div>
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-dark-500 text-sm">
+        <div className="pt-8 border-t border-qa-border flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-qa-muted text-sm">
             © {year} Ahmad Husein Alatas. All rights reserved.
           </p>
-          <p className="text-dark-600 text-xs font-mono">
+          <p className="text-qa-muted text-xs font-mono">
             Built with React + Tailwind CSS
           </p>
         </div>
