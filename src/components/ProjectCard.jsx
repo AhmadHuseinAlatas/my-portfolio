@@ -128,7 +128,7 @@ export default function ProjectCard({
             <img 
               src={image} 
               alt={title} 
-              className="w-full h-36 object-cover opacity-90 group-hover/img:opacity-100 transition-all duration-500 group-hover/img:scale-110"
+              className="w-full aspect-video object-cover opacity-90 group-hover/img:opacity-100 transition-all duration-500 group-hover/img:scale-110"
             />
             <div className="absolute inset-0 bg-emerald-900/60 opacity-0 group-hover/img:opacity-100 transition-opacity duration-300 flex items-center justify-center">
               <ZoomIn className="w-8 h-8 text-emerald-400 drop-shadow-lg" />
