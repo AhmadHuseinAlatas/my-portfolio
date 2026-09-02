@@ -1,4 +1,5 @@
 import { useState, useRef } from 'react'
+import { ZoomIn } from 'lucide-react'
 
 export default function ProjectCard({
   title,
@@ -9,6 +10,8 @@ export default function ProjectCard({
   status = 'active',
   featured = false,
   icon = 'QA',
+  image,
+  onImageClick,
 }) {
   const cardRef = useRef(null)
   const [tilt, setTilt] = useState({ x: 0, y: 0 })
@@ -110,6 +113,26 @@ export default function ProjectCard({
                 {tag}
               </span>
             ))}
+          </div>
+        )}
+
+        {/* Project Image */}
+        {image && (
+          <div 
+            className="mt-2 rounded-xl overflow-hidden border border-emerald-500/20 w-full relative group/img cursor-pointer flex-shrink-0 z-20"
+            onClick={(e) => {
+              e.stopPropagation();
+              onImageClick?.(image);
+            }}
+          >
+            <img 
+              src={image} 
+              alt={title} 
+              className="w-full h-36 object-cover opacity-90 group-hover/img:opacity-100 transition-all duration-500 group-hover/img:scale-110"
+            />
+            <div className="absolute inset-0 bg-emerald-900/60 opacity-0 group-hover/img:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+              <ZoomIn className="w-8 h-8 text-emerald-400 drop-shadow-lg" />
+            </div>
           </div>
         )}
 

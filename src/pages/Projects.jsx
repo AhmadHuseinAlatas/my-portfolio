@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import { X } from 'lucide-react'
 import ProjectCard from '../components/ProjectCard'
 
 const projectsData = [
@@ -45,7 +46,8 @@ const projectsData = [
     tags: ['React', 'Tailwind CSS', 'Vite', 'JavaScript'],
     category: 'Web Dev',
     liveUrl: '',
-    repoUrl: 'https://github.com/AhmadHuseinAlatas',
+    repoUrl: 'https://github.com/AhmadHuseinAlatas/my-portfolio',
+    image: '/portfolio-preview.jpg',
     status: 'active',
     featured: false,
     icon: 'WEB',
@@ -56,6 +58,7 @@ const categories = ['All', 'Automation', 'API Testing', 'Manual Testing', 'Web D
 
 export default function Projects() {
   const [activeCategory, setActiveCategory] = useState('All')
+  const [selectedImage, setSelectedImage] = useState(null)
 
   useEffect(() => {
     const els = document.querySelectorAll('.animate-on-scroll')
@@ -130,11 +133,37 @@ export default function Projects() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
           {filteredProjects.map((project, idx) => (
             <div key={project.id} className="animate-on-scroll" style={{ transitionDelay: `${idx * 90}ms` }}>
-              <ProjectCard {...project} />
+              <ProjectCard {...project} onImageClick={setSelectedImage} />
             </div>
           ))}
         </div>
       </div>
+
+      {/* Zoom Modal */}
+      {selectedImage && (
+        <div 
+          className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 animate-in fade-in duration-300"
+          onClick={() => setSelectedImage(null)}
+        >
+          <div className="relative max-w-5xl w-full max-h-[90vh] flex flex-col items-center justify-center">
+            <button 
+              className="absolute -top-12 right-0 md:-right-12 p-2 bg-qa-panel border border-qa-panel-border rounded-full text-qa-muted hover:text-emerald-400 hover:border-emerald-500/50 transition-colors z-[110]"
+              onClick={(e) => {
+                e.stopPropagation();
+                setSelectedImage(null);
+              }}
+            >
+              <X className="w-6 h-6" />
+            </button>
+            <img 
+              src={selectedImage} 
+              alt="Project Fullscreen" 
+              className="w-auto h-auto max-w-full max-h-[85vh] object-contain rounded-xl shadow-[0_0_50px_rgba(16,185,129,0.3)] border border-emerald-500/30 animate-in zoom-in-95 duration-300"
+              onClick={(e) => e.stopPropagation()}
+            />
+          </div>
+        </div>
+      )}
     </div>
   )
 }
