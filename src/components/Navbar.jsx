@@ -15,6 +15,16 @@ export default function Navbar() {
   const [theme, setTheme] = useState(() => {
     return localStorage.getItem('theme') || 'dark'
   })
+  const [modalOpen, setModalOpen] = useState(false)
+
+  // Hide navbar when image modal is open
+  useEffect(() => {
+    const observer = new MutationObserver(() => {
+      setModalOpen(document.body.classList.contains('modal-open'))
+    })
+    observer.observe(document.body, { attributes: true, attributeFilter: ['class'] })
+    return () => observer.disconnect()
+  }, [])
 
   useEffect(() => {
     if (theme === 'light') {
@@ -57,23 +67,16 @@ export default function Navbar() {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? 'glass-strong shadow-lg shadow-black/30 py-3'
-          : 'py-5 bg-transparent'
+        modalOpen
+          ? 'opacity-0 pointer-events-none'
+          : scrolled
+            ? 'glass-strong shadow-lg shadow-black/30 py-3'
+            : 'py-5 bg-transparent'
       }`}
     >
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Logo */}
         <a href="#home" className="flex items-center gap-3 group" aria-label="Ahmad Husein Alatas home">
-          <div className="relative w-10 h-10 rounded-2xl bg-qa-panel border border-qa-pass/35 flex items-center justify-center shadow-lg shadow-qa-pass/15 group-hover:-translate-y-0.5 group-hover:border-qa-pass/70 group-hover:shadow-qa-pass/30 transition-all duration-300 overflow-hidden">
-            <div className="absolute inset-0 bg-gradient-to-br from-qa-pass/25 via-transparent to-accent-400/20" />
-            <span className="relative font-mono font-black text-qa-light text-sm tracking-tight">AH</span>
-            <span className="absolute -right-1 -bottom-1 w-5 h-5 rounded-full bg-qa-pass text-qa-bg flex items-center justify-center shadow-lg shadow-qa-pass/30">
-              <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
-              </svg>
-            </span>
-          </div>
           <div className="hidden sm:flex flex-col leading-none">
             <span className="font-display font-extrabold text-qa-light text-base tracking-tight">
               Ahmad Husein

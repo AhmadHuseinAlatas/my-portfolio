@@ -1,6 +1,6 @@
 import StatusBadge from '../components/StatusBadge'
 import Timeline from '../components/Timeline'
-import { Briefcase, GraduationCap, Award } from 'lucide-react'
+import { Briefcase, GraduationCap, Award, Users } from 'lucide-react'
 
 const experiences = [
   {
@@ -51,25 +51,39 @@ const education = [
 
 const certifications = [
   {
-    year: '2023',
-    title: 'Certified Tester Foundation Level (CTFL)',
-    company: 'ISTQB',
-    location: 'Online',
-    description: 'Sertifikasi fundamental pengujian perangkat lunak berstandar internasional yang mencakup teknik desain pengujian, siklus hidup pengujian, dan manajemen kualitas.',
-    tags: ['ISTQB', 'Manual Testing', 'QA'],
+    year: 'Juli 2024',
+    title: 'Product Management Workshop TechnoFair 11.0',
+    company: 'BEM FIKTI Universitas Gunadarma',
+    location: 'Depok, Indonesia',
+    description: 'Berpartisipasi dalam workshop "Building a Strong Foundation: Mastering Product Management Skills" yang diselenggarakan pada acara TechnoFair 11.0.',
+    tags: ['Product Management', 'Workshop', 'TechnoFair'],
     badge: 'verified',
     current: false,
-  },
-  {
-    year: '2024',
-    title: 'Automated Software Testing with Cypress',
-    company: 'Udemy',
-    location: 'Online',
-    description: 'Pelatihan komprehensif tentang pengujian E2E (End-to-End) modern menggunakan Cypress, mencakup CI/CD dan pelaporan test otomatis.',
-    tags: ['Cypress', 'Automation', 'E2E'],
-    badge: 'passed',
-    current: false,
+    certificate: '/technofair-certificate.jpg',
   }
+]
+
+const organizations = [
+  {
+    year: 'November 2024 — September 2025',
+    title: 'Core Team Rektivisasi — Divisi Multimedia',
+    company: 'HIMSI Gunadarma',
+    location: 'Depok, Indonesia',
+    description: 'Bergabung sebagai Core Team pada program Rektivisasi HIMSI Gunadarma di Divisi Multimedia. Berkontribusi dalam pembuatan konten kreatif dan materi visual untuk kegiatan himpunan mahasiswa Sistem Informasi.',
+    tags: ['Organisasi', 'Multimedia', 'HIMSI', 'Core Team', 'Rektivisasi'],
+    badge: 'verified',
+    current: false,
+    gallery: [
+      {
+        src: '/himsi-1.jpg',
+        link: 'https://www.instagram.com/p/DOcNZoREqqb/?img_index=2',
+      },
+      {
+        src: '/himsi-2.jpg',
+        link: 'https://www.instagram.com/p/DDPWAakyPq9/?img_index=1',
+      },
+    ],
+  },
 ]
 
 export default function Experience() {
@@ -129,6 +143,17 @@ export default function Experience() {
             <h2 className="text-2xl font-bold text-qa-light">Pendidikan</h2>
           </div>
           <Timeline items={education} />
+        </div>
+
+        {/* Organization Section */}
+        <div className="mb-20">
+          <div className="flex items-center gap-3 mb-10 justify-center">
+            <div className="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center">
+              <Users className="w-5 h-5 text-emerald-400" />
+            </div>
+            <h2 className="text-2xl font-bold text-qa-light">Organisasi</h2>
+          </div>
+          <Timeline items={organizations} />
         </div>
 
         {/* Certifications Section */}
